@@ -14,6 +14,22 @@ Because PEAKEmoteLib is a direct code-calling API, we'll need to pull it in as a
 dotnet add package PEAKEmoteLib
 ```
 
+Now, open up your `.csproj` file. You should see a new block that looks like this:
+```
+<ItemGroup>
+  <PackageReference Include="PEAKEmoteLib" Version="VERSION.NUMBER.HERE"/>
+</ItemGroup>
+```
+
+Edit the `PackageReference` line to look like this:
+```
+<ItemGroup>
+  <PackageReference Include="PEAKEmoteLib" Version="VERSION.NUMBER.HERE" Private="False"/>
+</ItemGroup>
+```
+
+This tells .NET not to copy PEAKEmoteLib stuff to your output folder.
+
 ## BepInEx plugin
 
 Next, we need to tell BepInEx that our mod depends on PEAKEmoteLib. This ensures that things all load in the correct order.
