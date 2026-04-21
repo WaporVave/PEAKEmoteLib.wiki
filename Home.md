@@ -1,7 +1,7 @@
 This wiki will cover topics such as:
 
 - [Adding PEAKEmoteLib as a dependency for your mod](https://github.com/WaporVave/PEAKEmoteLib/wiki/Adding-PEAKEmoteLib-as-a-dependency)
-- (TODO) Creating animations and bundling them into a Unity asset bundle
+- [Creating animations and bundling them into a Unity asset bundle](https://github.com/WaporVave/PEAKEmoteLib/wiki/Creating-emote-animations)
 - [Creating and registering custom emotes](https://github.com/WaporVave/PEAKEmoteLib/wiki/Creating-and-registering-custom-emotes)
 - [Sample mod using PEAKEmoteLib](https://github.com/WaporVave/PEAK-Fortnite-Default-Dance-Emote)
 
